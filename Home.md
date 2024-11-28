@@ -1,3 +1,3 @@
-Welcome to the IgniteCV wiki!
+# What is IgniteCV?
 
-See pages to find usage information.
+IgniteCV is a GUI application created to analyze images and videos of various combustion experiments. Check the sidebar for details on functionality and usage guides.
