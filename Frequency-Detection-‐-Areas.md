@@ -1,6 +1,6 @@
 # Purpose
 
-The purpose of this function is to calculate the frequency (hz) of liquid sprays 
+The purpose of this function is to calculate the frequency (hz) of liquid sprays by calculating area of spray over time
 
 # Usage
 
